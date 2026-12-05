@@ -9,20 +9,15 @@
     background-color: rgb(236, 127, 255);
     background-color: rgb(2, 81, 199);
     color: #b774ff;
-
-
 }
 
 .gallery-container {
     display: grid;
-    grid-template-columns: repeat(1, 1fr);
-    gap: 80px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
     max-width: 1000px;
     margin: 100px auto;
-    padding: 100px;
-    background-color: rgb(37, 172, 255);
 }
-
 
 .main-display {
     grid-column: 1/-1;
