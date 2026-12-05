@@ -1,0 +1,60 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header h1,
+footer p {
+    text-align: center;
+}
+
+/*Mobile First (Default < 600px): Single Column */
+.photo-wall {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 1400px;
+    margin: 24px auto;
+}
+
+.photo-wall img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    margin-top: 32px;
+}
+
+/* Tablet (>=600px): Two Columns */
+@media (min-width: 600px) {
+    .photo-wall {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Small Desktop (>=900px): Three Columns */
+@media (min-width: 900px) {
+    .photo-wall {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Large Desktop (>=1200px): Four Columns */
+@media (min-width: 1200px) {
+    .photo-wall {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
