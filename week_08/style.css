@@ -37,6 +37,10 @@ body {
     letter-spacing: 0.5px;
 }
 
+.logo a:hover {
+    color: #f1c40f;
+}
+
 .nav-links {
     display: flex;
     gap: 1rem;
