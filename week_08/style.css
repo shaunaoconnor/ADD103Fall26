@@ -112,14 +112,18 @@ main {
     color: #0b3c5d;
     margin: 0.75rem 0 0.5rem 0;
     font-size: 1.25rem;
-    /* Set font size for car card headings */
+}
+
+@media (max-width: 768px) {
+    .car-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 .car-img {
     width: 100%;
     height: 220px;
     object-fit: cover;
-    /* Ensure the image covers the specified width and height */
     border-radius: 6px;
     margin-bottom: 1rem;
 }
@@ -132,13 +136,6 @@ main {
     /* Add a top border to the footer */
     margin-top: 3rem;
     /* Add top margin to the footer */
-}
-
-@media (max-width: 768px) {
-    .car-gallery-grid {
-        grid-template-columns: repeat(2, 1fr);
-        /* Ensure two-column layout on smaller screens */
-    }
 }
 
 img {
