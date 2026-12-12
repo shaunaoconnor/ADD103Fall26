@@ -87,7 +87,7 @@ main {
     margin-bottom: 0.75rem;
 }
 
-.hightlight-text {
+.highlight-text {
     color: var(--primary-blue);
     font-weight: bold;
     margin-top: 1rem;
@@ -140,4 +140,19 @@ main {
         grid-template-columns: repeat(2, 1fr);
         /* Ensure two-column layout on smaller screens */
     }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.car-card img,
+.car-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
 }
